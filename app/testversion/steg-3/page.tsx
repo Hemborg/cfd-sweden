@@ -39,7 +39,7 @@ export default function Steg3Page() {
               <strong>Cirkeln sluts i hörn 1</strong>
               <p>Myndigheternas svängningar tvingar oss tillbaka till våra egna kriterier för sanning.</p>
             </div>
-            <Link href="/testversion" className="btn-primary">Tillbaka till steg 1: Hur vet jag? →</Link>
+            <Link href="/testversion/steg-1" className="btn-primary">Tillbaka till steg 1: Hur vet jag? →</Link>
           </div>
         </div>
       </div>
