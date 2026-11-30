@@ -227,10 +227,8 @@ function renderSidebar() {
     const el = document.createElement('a');
     el.className = 'sev dim';
     el.id = 'sev-' + ev.id;
-    el.href = ev.links[0].url;
-    el.target = '_blank';
-    el.rel = 'noopener noreferrer';
-    el.title = ev.links[0].label;
+    el.href = '/testversion/quiz/' + ev.id;
+    el.title = 'Läs mer om ' + ev.name;
     el.innerHTML =
       `<span class="sev-flag">${ev.flag}</span>` +
       `<span class="sev-name">${ev.name}</span>` +
