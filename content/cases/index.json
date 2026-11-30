@@ -1,0 +1,396 @@
+[
+  {
+    "id": "hessdalen",
+    "name": "Hessdalen-fenomenet",
+    "country": "Norge",
+    "flag": "🇳🇴",
+    "year": "1981–",
+    "desc": "Okända ljusfenomen i Hessdalen-dalen har mätts systematiskt sedan 1984 av Project Hessdalen. Ljusen är verkliga och mätbara; orsaken saknar fortfarande vetenskaplig konsensus.",
+    "why": "Peer-reviewed forskning, replikerbara mätningar, ingen vedertagen förklaring.",
+    "types": [
+      "empiriker",
+      "monster"
+    ],
+    "min": 0,
+    "links": [
+      {
+        "label": "Project Hessdalen — rapportarkiv",
+        "url": "https://old.hessdalen.org/reports/"
+      },
+      {
+        "label": "Vetenskapliga artiklar (peer-reviewed)",
+        "url": "https://hessdalen.org/papers"
+      }
+    ],
+    "category": "A",
+    "level": 1
+  },
+  {
+    "id": "nimitz",
+    "name": "USS Nimitz / Tic Tac",
+    "country": "USA",
+    "flag": "🇺🇸",
+    "year": "2004",
+    "desc": "Piloter från USS Nimitz filmade ett vitt ovalformigt objekt som rörde sig på sätt som trotsar kända fysiklagar. Tre separata sensorsystem registrerade objektet samtidigt.",
+    "why": "Sensor-fusion från militär utrustning, frigivna officiellt av Pentagon 2017.",
+    "types": [
+      "empiriker",
+      "institutionalist"
+    ],
+    "min": 0,
+    "links": [
+      {
+        "label": "DoD pressrelease — officiell frigivning av UAP-video",
+        "url": "https://www.defense.gov/News/Releases/Release/Article/2165713/department-of-defense-releases-three-short-videos-of-unidentified-aerial-phenomena/"
+      },
+      {
+        "label": "AARO — All-domain Anomaly Resolution Office",
+        "url": "https://www.aaro.mil/"
+      }
+    ],
+    "category": "C",
+    "level": 1
+  },
+  {
+    "id": "dronare",
+    "name": "UAP-drönarvågen",
+    "country": "USA",
+    "flag": "🇺🇸",
+    "year": "2024",
+    "desc": "Under hösten 2024 rapporterades hundratals okända farkoster över New Jersey och flera amerikanska militärbaser. FBI öppnade utredning. Ingen officiell förklaring har presenterats.",
+    "why": "Nutida, radar-bekräftat, FBI-utredning aktiv — inga enkla förklaringar presenterade.",
+    "types": [
+      "empiriker",
+      "institutionalist",
+      "monster"
+    ],
+    "min": 0,
+    "links": [
+      {
+        "label": "AARO — UAP-rapportering och incidentregister",
+        "url": "https://www.aaro.mil/"
+      },
+      {
+        "label": "Senate Armed Services Committee — UAP-utfrågning 2024",
+        "url": "https://www.armed-services.senate.gov/hearings/to-receive-testimony-on-unidentified-aerial-phenomena"
+      }
+    ],
+    "category": "C",
+    "level": 1
+  },
+  {
+    "id": "belgien",
+    "name": "Belgiens UFO-våg",
+    "country": "Belgien",
+    "flag": "🇧🇪",
+    "year": "1989–90",
+    "desc": "Under 18 månader rapporterade över 13 000 vittnen triangelformiga objekt. NATO:s F-16:or scramblades och fick radarkontakt — men objekten accelererade till hastigheter inga kända flygplan kan uppnå.",
+    "why": "NATO-radar, militärrapporter, 13 000+ vittnen, belgisk statsminister erkände fenomenet.",
+    "types": [
+      "empiriker",
+      "institutionalist",
+      "monster"
+    ],
+    "min": 2,
+    "links": [
+      {
+        "label": "Wikipedia — Belgian UFO wave (radar och F-16-dokumentation)",
+        "url": "https://en.wikipedia.org/wiki/Belgian_UFO_wave"
+      },
+      {
+        "label": "NARCAP — UAP och flygsäkerhet",
+        "url": "https://www.narcap.org/uap-studies"
+      }
+    ],
+    "category": "C",
+    "level": 1
+  },
+  {
+    "id": "tehran",
+    "name": "Tehran F-4-incidenten",
+    "country": "Iran",
+    "flag": "🇮🇷",
+    "year": "1976",
+    "desc": "Iransk militär scramble av F-4 Phantom mot ett okänt objekt. Varje gång piloten försökte låsa in vapensystem slutade elektroniken fungera.",
+    "why": "DIA-rapport avklassificerad, elektronisk störning av militärjet är svår att bortförklara.",
+    "types": [
+      "empiriker",
+      "institutionalist"
+    ],
+    "min": 2,
+    "links": [
+      {
+        "label": "The Black Vault — avklassificerad DIA- och NSA-rapport",
+        "url": "https://www.theblackvault.com/documentarchive/the-1976-iran-incident-ufo-encounter-over-tehran-iran/"
+      },
+      {
+        "label": "NARCAP — UAP och flygsäkerhet",
+        "url": "https://www.narcap.org/uap-studies"
+      }
+    ],
+    "category": "C",
+    "level": 1
+  },
+  {
+    "id": "jal",
+    "name": "JAL 1628",
+    "country": "Japan · Alaska",
+    "flag": "🇯🇵",
+    "year": "1986",
+    "desc": "Kapten Terauchi rapporterade ett massivt objekt som följde hans Boeing 747 under 50 minuter. FAA bekräftade radarkontakt.",
+    "why": "FAA-utredning, oberoende radarkontakt, erfaren pilot med militär bakgrund.",
+    "types": [
+      "institutionalist",
+      "testimonalist"
+    ],
+    "min": 2,
+    "links": [
+      {
+        "label": "Internet Archive — FAA:s originalhandlingar (JAL 1628)",
+        "url": "https://archive.org/details/jal1628"
+      },
+      {
+        "label": "NARCAP — internationella fallrapporter",
+        "url": "https://www.narcap.org/international-reports"
+      }
+    ],
+    "category": "C",
+    "level": 1
+  },
+  {
+    "id": "rendlesham",
+    "name": "Rendlesham Forest",
+    "country": "Storbritannien",
+    "flag": "🇬🇧",
+    "year": "1980",
+    "desc": "Militärer vid RAF Bentwaters vittnade om ett lysande objekt under tre nätter. Strålningsnivåer uppmättes vid landningsplatsen. Lt Col Charles Halt rapporterade officiellt.",
+    "why": "Officiell militärrapport (Halt-memorandumet), uppmätt strålning, flera oberoende officersvittnen.",
+    "types": [
+      "institutionalist",
+      "testimonalist",
+      "empiriker"
+    ],
+    "min": 3,
+    "links": [
+      {
+        "label": "UK National Archives — UFO-handlingar (inkl. Rendlesham)",
+        "url": "https://www.nationalarchives.gov.uk/explore-the-collection/explore-by-time-period/postwar/ufo-reports/"
+      },
+      {
+        "label": "The Black Vault — DEFE 24-2094 (avklassificerade brittiska handlingar)",
+        "url": "https://documents.theblackvault.com/documents/ufos/UK/defe-24-2094-1.pdf"
+      }
+    ],
+    "category": "C",
+    "level": 2
+  },
+  {
+    "id": "ariel",
+    "name": "Ariel School, Ruwa",
+    "country": "Zimbabwe",
+    "flag": "🇿🇼",
+    "year": "1994",
+    "desc": "62 barn vittnade om en landning och kontakt med varelse. Berättelserna var konsistenta och oberoende — var och en ritade vad de sett utan kommunikation med varandra.",
+    "why": "62 oberoende barn med konsistenta detaljer, utredning av John Mack (Harvard).",
+    "types": [
+      "testimonalist",
+      "monster"
+    ],
+    "min": 11,
+    "links": [
+      {
+        "label": "John Mack Institute — Ariel Phenomenon-dokumentären (2022)",
+        "url": "http://johnemackinstitute.org/2022/05/ariel-phenomenon-worth-every-second-of-the-wait/"
+      },
+      {
+        "label": "John Mack Institute — audio/video-arkiv",
+        "url": "https://johnemackinstitute.org/audiovideo/"
+      }
+    ],
+    "category": "B",
+    "level": 3
+  },
+  {
+    "id": "westall",
+    "name": "Westall 1966",
+    "country": "Australien",
+    "flag": "🇦🇺",
+    "year": "1966",
+    "desc": "Elever och lärare vid Westall High School såg ett runt, silvergrått objekt gå ned mot ett grönområde och lyfta igen. Uppgifterna om antalet vittnen varierar.",
+    "why": "Många vittnen i dagsljus; flera förklaringar har föreslagits.",
+    "types": [
+      "testimonalist",
+      "monster"
+    ],
+    "min": 3,
+    "links": [
+      {
+        "label": "Wikipedia — Westall UFO incident",
+        "url": "https://en.wikipedia.org/wiki/Westall_UFO"
+      },
+      {
+        "label": "State Library Victoria — Strange lights in the sky (1966)",
+        "url": "https://blogs.slv.vic.gov.au/our-stories/strange-lights-in-the-sky-the-westall-ufo-event-1966/"
+      }
+    ],
+    "category": "A",
+    "level": 2
+  },
+  {
+    "id": "varghinha",
+    "name": "Varghinha-incidenten",
+    "country": "Brasilien",
+    "flag": "🇧🇷",
+    "year": "1996",
+    "desc": "Flera civila vittnade om ett skadat utomjordiskt väsen. Brasiliansk militär kallades in och vittnen rapporterade att varelsen transporterades bort.",
+    "why": "Flera oberoende vittnen och militärt ingripande enligt vittnesuppgifter. Källor: vittnen vid National Press Club i Washington och James Fox dokumentärer.",
+    "types": [
+      "testimonalist",
+      "institutionalist",
+      "monster"
+    ],
+    "min": 11,
+    "links": [
+      {
+        "label": "Wikipedia — Varginha incident",
+        "url": "https://en.wikipedia.org/wiki/Varginha_incident"
+      },
+      {
+        "label": "UAPedia — Varghinha 1996 (fallanalys)",
+        "url": "https://www.uapedia.ai/wiki/varginha-incident-1996/"
+      }
+    ],
+    "category": "C",
+    "level": 3
+  },
+  {
+    "id": "walton",
+    "name": "Travis Walton",
+    "country": "USA",
+    "flag": "🇺🇸",
+    "year": "1975",
+    "desc": "Skogsarbetaren Travis Walton försvann under fem dagar. Sex kollegor godkändes i polygrafer. Walton beskriver detaljerat en upplevelse ombord.",
+    "why": "Sex vittnen godkände polygrafer, försvinnandet polisanmält och verifierat.",
+    "types": [
+      "testimonalist",
+      "intuitiv"
+    ],
+    "min": 11,
+    "links": [
+      {
+        "label": "Wikipedia — Travis Walton incident",
+        "url": "https://en.wikipedia.org/wiki/Travis_Walton_incident"
+      },
+      {
+        "label": "UFO Evidence — originaldokumentation och fallanalys",
+        "url": "http://www.ufoevidence.org/cases/case242.htm"
+      }
+    ],
+    "category": "B",
+    "level": 3
+  },
+  {
+    "id": "colares",
+    "name": "Colares-incidenten",
+    "country": "Brasilien",
+    "flag": "🇧🇷",
+    "year": "1977",
+    "desc": "Invånare på ön Colares rapporterade strålskador från okända objekt. Brasiliansk militär dokumenterade i Operation Prato — delvis avklassificerades 2000.",
+    "why": "Militär dokumentation, biologiska skador, avklassificerade bilder från Operation Prato.",
+    "types": [
+      "empiriker",
+      "institutionalist",
+      "monster"
+    ],
+    "min": 5,
+    "links": [
+      {
+        "label": "Wikipedia — Operação Prato (militärutredningen)",
+        "url": "https://en.wikipedia.org/wiki/Opera%C3%A7%C3%A3o_Prato"
+      },
+      {
+        "label": "UAPedia — Colares 1977–78 (fallanalys)",
+        "url": "https://www.uapedia.ai/wiki/colares-1977-to-1978-from-uap-flap-to-military-investigation-and-filled-hospital-beds/"
+      }
+    ],
+    "category": "C",
+    "level": 2
+  },
+  {
+    "id": "ambres",
+    "name": "Ambres — Sture Johansson",
+    "country": "Sverige",
+    "flag": "🇸🇪",
+    "year": "1972–90-tal",
+    "desc": "Sture Johansson kanaliserade en entitet kallad Ambres med ett kosmologiskt budskap. Fenomenet nådde bred publik i Sverige och är strukturellt likartat med moderna kontaktberättelser.",
+    "why": "Intern konsistens i budskapet, brett genomslag i Sverige, paralleller med Seth och Bashar.",
+    "types": [
+      "intuitiv"
+    ],
+    "min": 6,
+    "links": [
+      {
+        "label": "AFU — Archives for the Unexplained, Norrköping",
+        "url": "https://www.afu.se/"
+      },
+      {
+        "label": "Kungliga Biblioteket — sök Ambres i Libris",
+        "url": "https://libris.kb.se/"
+      }
+    ],
+    "category": "B",
+    "level": 3
+  },
+  {
+    "id": "bashar",
+    "name": "Bashar — Darryl Anka",
+    "country": "USA",
+    "flag": "🇺🇸",
+    "year": "1983–",
+    "desc": "Darryl Anka har sedan 1983 kanaliserat en entitet kallad Bashar. Budskapen innehåller kosmologiska påståenden med intern konsistens som fascinerat även skeptiker.",
+    "why": "Intern konsistens under 40+ år, strukturlikhet med historiska kontaktfall.",
+    "types": [
+      "intuitiv",
+      "monster"
+    ],
+    "min": 11,
+    "links": [
+      {
+        "label": "Bashar.org — om Darryl Anka",
+        "url": "https://www.bashar.org/darryl-anka"
+      },
+      {
+        "label": "Bashar.org — sessioner och events",
+        "url": "https://www.bashar.org/private-sessions"
+      }
+    ],
+    "category": "B",
+    "level": 3
+  },
+  {
+    "id": "dee",
+    "name": "Enochiska kontakterna — John Dee",
+    "country": "England",
+    "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+    "year": "1582–89",
+    "desc": "Elizabeths hovastronom John Dee tog emot ett komplett språksystem via kristallskådning. Systemet är internt konsistent och strukturellt likt moderna kontaktrapporter 400 år senare.",
+    "why": "Historisk djup, intern konsistens, strukturell koppling till moderna fall utan möjlig kulturell länk.",
+    "types": [
+      "intuitiv",
+      "monster"
+    ],
+    "min": 9,
+    "links": [
+      {
+        "label": "British Library — Sloane MS 3188 (John Dees änglakontakter)",
+        "url": "https://searcharchives.bl.uk/catalog/040-002115572"
+      },
+      {
+        "label": "Hermetic Library — The John Dee Publication Project",
+        "url": "https://hermetic.com/jdpp/index"
+      }
+    ],
+    "category": "B",
+    "level": 3
+  }
+]

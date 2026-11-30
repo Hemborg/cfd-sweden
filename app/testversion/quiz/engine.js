@@ -1,6 +1,8 @@
 /* eslint-disable */
+import cases from "@/content/cases/index.json";
 // Quiz logic from the original uapquiz.html. Call after the markup is in the DOM; returns a cleanup function.
 export function startQuiz() {
+const events = cases;
 const controller = new AbortController();
 /* ===================== DATA ===================== */
 
@@ -72,87 +74,10 @@ const typeLabels={
   intuitiv:        {label:'Intuitiv',          emoji:'🧘'},
 };
 
-const events=[
-  {id:'hessdalen',name:'Hessdalen-fenomenet',country:'Norge',flag:'🇳🇴',year:'1981–',
-   desc:'Okända ljusfenomen i Hessdalen-dalen har mätts systematiskt sedan 1984 av Project Hessdalen. Ljusen är verkliga och mätbara; orsaken saknar fortfarande vetenskaplig konsensus.',
-   why:'Peer-reviewed forskning, replikerbara mätningar, ingen vedertagen förklaring.',
-   types:['empiriker','monster'],min:0,
-   links:[{label:'Project Hessdalen — rapportarkiv',url:'https://old.hessdalen.org/reports/'},{label:'Vetenskapliga artiklar (peer-reviewed)',url:'https://hessdalen.org/papers'}]},
-  {id:'nimitz',name:'USS Nimitz / Tic Tac',country:'USA',flag:'🇺🇸',year:'2004',
-   desc:'Piloter från USS Nimitz filmade ett vitt ovalformigt objekt som rörde sig på sätt som trotsar kända fysiklagar. Tre separata sensorsystem registrerade objektet samtidigt.',
-   why:'Sensor-fusion från militär utrustning, frigivna officiellt av Pentagon 2017.',
-   types:['empiriker','institutionalist'],min:0,
-   links:[{label:'DoD pressrelease — officiell frigivning av UAP-video',url:'https://www.defense.gov/News/Releases/Release/Article/2165713/department-of-defense-releases-three-short-videos-of-unidentified-aerial-phenomena/'},{label:'AARO — All-domain Anomaly Resolution Office',url:'https://www.aaro.mil/'}]},
-  {id:'dronare',name:'UAP-drönarvågen',country:'USA',flag:'🇺🇸',year:'2024',
-   desc:'Under hösten 2024 rapporterades hundratals okända farkoster över New Jersey och flera amerikanska militärbaser. FBI öppnade utredning. Ingen officiell förklaring har presenterats.',
-   why:'Nutida, radar-bekräftat, FBI-utredning aktiv — inga enkla förklaringar presenterade.',
-   types:['empiriker','institutionalist','monster'],min:0,
-   links:[{label:'AARO — UAP-rapportering och incidentregister',url:'https://www.aaro.mil/'},{label:'Senate Armed Services Committee — UAP-utfrågning 2024',url:'https://www.armed-services.senate.gov/hearings/to-receive-testimony-on-unidentified-aerial-phenomena'}]},
-  {id:'belgien',name:'Belgiens UFO-våg',country:'Belgien',flag:'🇧🇪',year:'1989–90',
-   desc:'Under 18 månader rapporterade över 13 000 vittnen triangelformiga objekt. NATO:s F-16:or scramblades och fick radarkontakt — men objekten accelererade till hastigheter inga kända flygplan kan uppnå.',
-   why:'NATO-radar, militärrapporter, 13 000+ vittnen, belgisk statsminister erkände fenomenet.',
-   types:['empiriker','institutionalist','monster'],min:2,
-   links:[{label:'Wikipedia — Belgian UFO wave (radar och F-16-dokumentation)',url:'https://en.wikipedia.org/wiki/Belgian_UFO_wave'},{label:'NARCAP — UAP och flygsäkerhet',url:'https://www.narcap.org/uap-studies'}]},
-  {id:'tehran',name:'Tehran F-4-incidenten',country:'Iran',flag:'🇮🇷',year:'1976',
-   desc:'Iransk militär scramble av F-4 Phantom mot ett okänt objekt. Varje gång piloten försökte låsa in vapensystem slutade elektroniken fungera.',
-   why:'DIA-rapport avklassificerad, elektronisk störning av militärjet är svår att bortförklara.',
-   types:['empiriker','institutionalist'],min:2,
-   links:[{label:'The Black Vault — avklassificerad DIA- och NSA-rapport',url:'https://www.theblackvault.com/documentarchive/the-1976-iran-incident-ufo-encounter-over-tehran-iran/'},{label:'NARCAP — UAP och flygsäkerhet',url:'https://www.narcap.org/uap-studies'}]},
-  {id:'jal',name:'JAL 1628',country:'Japan · Alaska',flag:'🇯🇵',year:'1986',
-   desc:'Kapten Terauchi rapporterade ett massivt objekt som följde hans Boeing 747 under 50 minuter. FAA bekräftade radarkontakt.',
-   why:'FAA-utredning, oberoende radarkontakt, erfaren pilot med militär bakgrund.',
-   types:['institutionalist','testimonalist'],min:2,
-   links:[{label:'Internet Archive — FAA:s originalhandlingar (JAL 1628)',url:'https://archive.org/details/jal1628'},{label:'NARCAP — internationella fallrapporter',url:'https://www.narcap.org/international-reports'}]},
-  {id:'rendlesham',name:'Rendlesham Forest',country:'Storbritannien',flag:'🇬🇧',year:'1980',
-   desc:'Militärer vid RAF Bentwaters vittnade om ett lysande objekt under tre nätter. Strålningsnivåer uppmättes vid landningsplatsen. Lt Col Charles Halt rapporterade officiellt.',
-   why:'Officiell militärrapport (Halt-memorandumet), uppmätt strålning, flera oberoende officersvittnen.',
-   types:['institutionalist','testimonalist','empiriker'],min:3,
-   links:[{label:'UK National Archives — UFO-handlingar (inkl. Rendlesham)',url:'https://www.nationalarchives.gov.uk/explore-the-collection/explore-by-time-period/postwar/ufo-reports/'},{label:'The Black Vault — DEFE 24-2094 (avklassificerade brittiska handlingar)',url:'https://documents.theblackvault.com/documents/ufos/UK/defe-24-2094-1.pdf'}]},
-  {id:'ariel',name:'Ariel School, Ruwa',country:'Zimbabwe',flag:'🇿🇼',year:'1994',
-   desc:'62 barn vittnade om en landning och kontakt med varelse. Berättelserna var konsistenta och oberoende — var och en ritade vad de sett utan kommunikation med varandra.',
-   why:'62 oberoende barn med konsistenta detaljer, utredning av John Mack (Harvard).',
-   types:['testimonalist','monster'],min:3,
-   links:[{label:'John Mack Institute — Ariel Phenomenon-dokumentären (2022)',url:'http://johnemackinstitute.org/2022/05/ariel-phenomenon-worth-every-second-of-the-wait/'},{label:'John Mack Institute — audio/video-arkiv',url:'https://johnemackinstitute.org/audiovideo/'}]},
-  {id:'westall',name:'Westall 1966',country:'Australien',flag:'🇦🇺',year:'1966',
-   desc:'Elever och lärare vid Westall High School såg ett runt, silvergrått objekt gå ned mot ett grönområde och lyfta igen. Uppgifterna om antalet vittnen varierar.',
-   why:'Många vittnen i dagsljus; flera förklaringar har föreslagits.',
-   types:['testimonalist','monster'],min:3,
-   links:[{label:'Wikipedia — Westall UFO incident',url:'https://en.wikipedia.org/wiki/Westall_UFO'},{label:'State Library Victoria — Strange lights in the sky (1966)',url:'https://blogs.slv.vic.gov.au/our-stories/strange-lights-in-the-sky-the-westall-ufo-event-1966/'}]},
-  {id:'varghinha',name:'Varghinha-incidenten',country:'Brasilien',flag:'🇧🇷',year:'1996',
-   desc:'Flera civila vittnade om ett skadat utomjordiskt väsen. Brasiliansk militär kallades in och vittnen rapporterade att varelsen transporterades bort.',
-   why:'Multipla oberoende vittnen, militärt ingripande bekräftat, officiell tystnad fortfarande.',
-   types:['testimonalist','institutionalist','monster'],min:4,
-   links:[{label:'Wikipedia — Varginha incident',url:'https://en.wikipedia.org/wiki/Varginha_incident'},{label:'UAPedia — Varghinha 1996 (fallanalys)',url:'https://www.uapedia.ai/wiki/varginha-incident-1996/'}]},
-  {id:'walton',name:'Travis Walton',country:'USA',flag:'🇺🇸',year:'1975',
-   desc:'Skogsarbetaren Travis Walton försvann under fem dagar. Sex kollegor godkändes i polygrafer. Walton beskriver detaljerat en upplevelse ombord.',
-   why:'Sex vittnen godkände polygrafer, försvinnandet polisanmält och verifierat.',
-   types:['testimonalist','intuitiv'],min:5,
-   links:[{label:'Wikipedia — Travis Walton incident',url:'https://en.wikipedia.org/wiki/Travis_Walton_incident'},{label:'UFO Evidence — originaldokumentation och fallanalys',url:'http://www.ufoevidence.org/cases/case242.htm'}]},
-  {id:'colares',name:'Colares-incidenten',country:'Brasilien',flag:'🇧🇷',year:'1977',
-   desc:'Invånare på ön Colares rapporterade strålskador från okända objekt. Brasiliansk militär dokumenterade i Operation Prato — delvis avklassificerades 2000.',
-   why:'Militär dokumentation, biologiska skador, avklassificerade bilder från Operation Prato.',
-   types:['empiriker','institutionalist','monster'],min:5,
-   links:[{label:'Wikipedia — Operação Prato (militärutredningen)',url:'https://en.wikipedia.org/wiki/Opera%C3%A7%C3%A3o_Prato'},{label:'UAPedia — Colares 1977–78 (fallanalys)',url:'https://www.uapedia.ai/wiki/colares-1977-to-1978-from-uap-flap-to-military-investigation-and-filled-hospital-beds/'}]},
-  {id:'ambres',name:'Ambres — Sture Johansson',country:'Sverige',flag:'🇸🇪',year:'1972–90-tal',
-   desc:'Sture Johansson kanaliserade en entitet kallad Ambres med ett kosmologiskt budskap. Fenomenet nådde bred publik i Sverige och är strukturellt likartat med moderna kontaktberättelser.',
-   why:'Intern konsistens i budskapet, brett genomslag i Sverige, paralleller med Seth och Bashar.',
-   types:['intuitiv'],min:6,
-   links:[{label:'AFU — Archives for the Unexplained, Norrköping',url:'https://www.afu.se/'},{label:'Kungliga Biblioteket — sök Ambres i Libris',url:'https://libris.kb.se/'}]},
-  {id:'bashar',name:'Bashar — Darryl Anka',country:'USA',flag:'🇺🇸',year:'1983–',
-   desc:'Darryl Anka har sedan 1983 kanaliserat en entitet kallad Bashar. Budskapen innehåller kosmologiska påståenden med intern konsistens som fascinerat även skeptiker.',
-   why:'Intern konsistens under 40+ år, strukturlikhet med historiska kontaktfall.',
-   types:['intuitiv','monster'],min:8,
-   links:[{label:'Bashar.org — om Darryl Anka',url:'https://www.bashar.org/darryl-anka'},{label:'Bashar.org — sessioner och events',url:'https://www.bashar.org/private-sessions'}]},
-  {id:'dee',name:'Enochiska kontakterna — John Dee',country:'England',flag:'🏴󠁧󠁢󠁥󠁮󠁧󠁿',year:'1582–89',
-   desc:'Elizabeths hovastronom John Dee tog emot ett komplett språksystem via kristallskådning. Systemet är internt konsistent och strukturellt likt moderna kontaktrapporter 400 år senare.',
-   why:'Historisk djup, intern konsistens, strukturell koppling till moderna fall utan möjlig kulturell länk.',
-   types:['intuitiv','monster'],min:9,
-   links:[{label:'British Library — Sloane MS 3188 (John Dees änglakontakter)',url:'https://searcharchives.bl.uk/catalog/040-002115572'},{label:'Hermetic Library — The John Dee Publication Project',url:'https://hermetic.com/jdpp/index'}]},
-];
-
 /* ===================== MATRIX CONSTANTS ===================== */
 const TYPE_ORDER = ['empiriker','institutionalist','testimonalist','monster','intuitiv'];
-const TYPE_SHORT  = ['Emp.','Inst.','Test.','Mön.','Int.'];
+// ­ = mjukt bindestreck, bryts bara om kolumnen är för smal
+const TYPE_SHORT  = ['Empi­riker','Institu­tiona­list','Testi­mona­list','Mönster­igen­kännare','Intui­tiv'];
 const LEVEL_SHORT = ['Skeptiker','Agnostiker','Militärt','Globalt','Kontakt'];
 const SCORE_ROWS  = [0, 3, 6, 9, 11]; // min score for each row
 
@@ -162,6 +87,10 @@ function scoreToRow(min) {
   if (min <= 8)  return 2;
   if (min <= 10) return 3;
   return 4;
+}
+// En enda regel för nivå: fallets rad ligger på eller ovanför användarens rad
+function levelMatch(ev, score) {
+  return scoreToRow(ev.min) <= scoreToCurrentRow(score);
 }
 function scoreToCurrentRow(score) {
   if (score >= 11) return 4;
@@ -227,7 +156,7 @@ function renderSidebar() {
     const el = document.createElement('a');
     el.className = 'sev dim';
     el.id = 'sev-' + ev.id;
-    el.href = '/testversion/quiz/' + ev.id;
+    el.href = '/lar-dig-mer/fall/' + ev.id;
     el.title = 'Läs mer om ' + ev.name;
     el.innerHTML =
       `<span class="sev-flag">${ev.flag}</span>` +
@@ -250,7 +179,7 @@ function updateSidebar(finalIds) {
       cls += ' passive'; activeCount = events.length;
     } else {
       const typeMatch = ev.types.includes(state.truthType);
-      const scoreMatch = ev.min <= state.score + 4;
+      const scoreMatch = levelMatch(ev, state.score);
       if (typeMatch && scoreMatch) { cls += ' featured'; activeCount++; }
       else if (typeMatch || scoreMatch) cls += ' active';
       else cls += ' dim';
@@ -353,7 +282,7 @@ function updateMatrix(finalIds) {
       dot.className += ' passive';
     } else {
       const typeMatch = col === typeCol;
-      const scoreMatch = row <= scoreRow;
+      const scoreMatch = row <= scoreRow; // samma regel som levelMatch
       if (typeMatch && scoreMatch) dot.className += ' featured';
       else if (typeMatch) dot.className += ' type-match';
       else if (scoreMatch) dot.className += ' score-match';
@@ -433,10 +362,10 @@ function goForward(){
 function getDiag(s){return diagnoses.find(d=>s>=d.range[0]&&s<=d.range[1])||diagnoses[diagnoses.length-1];}
 
 function getTopEvents(tt,score){
-  let pool=events.filter(e=>e.types.includes(tt)&&e.min<=score+3);
-  if(pool.length<3) events.forEach(e=>{if(!pool.includes(e)&&e.min<=score+4)pool.push(e);});
-  pool.sort((a,b)=>(a.types.includes(tt)?0:1)-(b.types.includes(tt)?0:1));
-  return pool.slice(0,4);
+  const typed=e=>e.types.includes(tt);
+  // först typ + nivå, sedan bara nivå (båda närmast användarens nivå först), sist övriga (lägsta först)
+  const rank=e=>levelMatch(e,score)?(typed(e)?0:1):2;
+  return [...events].sort((a,b)=>rank(a)-rank(b)||(rank(a)===2?a.min-b.min:b.min-a.min)).slice(0,4);
 }
 
 function saveResult(diag,tt){
@@ -464,7 +393,7 @@ function showResult(){
   const grid=document.getElementById('r-events');
   grid.innerHTML='';
   topEvs.forEach(ev=>{
-    const readMore=`<a class="ev-link ev-readmore" href="/testversion/quiz/${ev.id}">📖 Läs mer om fallet</a>`;
+    const readMore=`<a class="ev-link ev-readmore" href="/lar-dig-mer/fall/${ev.id}">📖 Läs mer om fallet</a>`;
     const linksHTML=readMore+ev.links.map(l=>`<a class="ev-link" href="${l.url}" target="_blank" rel="noopener noreferrer">${l.label}</a>`).join('');
     const card=document.createElement('div');
     card.className='event-card';

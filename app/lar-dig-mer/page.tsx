@@ -2,9 +2,10 @@
 
 import { useState } from "react";
 import { PageLayout } from "@/components/PageLayout";
+import cases from "@/content/cases/index.json";
 
 type Resource = {
-  mediatype: "Podd" | "Bok" | "Artikel" | "Film" | "Kurs" | "Dokument";
+  mediatype: "Podd" | "Bok" | "Artikel" | "Film" | "Kurs" | "Dokument" | "Fall";
   category: "A" | "B" | "C";
   level: 1 | 2 | 3;
   lang: "sv" | "en";
@@ -13,6 +14,7 @@ type Resource = {
   author?: string;  // bok/artikel/film
   year?: number;
   url?: string;
+  caseUrl?: string; // fördjupningssida för ett kort som också länkar externt
 };
 
 const CATEGORY_LABELS: Record<string, string> = {
@@ -93,7 +95,7 @@ const RESOURCES: Resource[] = [
   { mediatype: "Artikel",  category: "A", level: 3, lang: "en", title: "The Scientific Investigation of Unidentified Aerial Phenomena (UAP) Using Multimodal Ground-Based Observatories", author: "Wesley Watters m.fl.", year: 2023, url: "https://doi.org/10.1142/S2251171723400068" },
 
   // Personligt – Introduktion
-  { mediatype: "Film",     category: "B", level: 1, lang: "en", title: "Ariel Phenomenon", author: "Randall Nickerson (reg.)", year: 2022, url: "https://arielfilm.com" },
+  { mediatype: "Film",     category: "B", level: 1, lang: "en", title: "Ariel Phenomenon", author: "Randall Nickerson (reg.)", year: 2022, url: "https://arielfilm.com", caseUrl: "/lar-dig-mer/fall/ariel" },
 
   // Personligt – Medel
   { mediatype: "Bok",      category: "B", level: 2, lang: "en", title: "American Cosmic: UFOs, Religion, Technology",        author: "Diana Walsh Pasulka",    year: 2019, url: "https://global.oup.com/academic/product/american-cosmic-9780190692889" },
@@ -119,9 +121,21 @@ const RESOURCES: Resource[] = [
 
   // Transparens – Avancerad
   { mediatype: "Bok",      category: "C", level: 3, lang: "en", title: "UFOs and the National Security State, Vol. I: An Unclassified History, 1941–1973", author: "Richard M. Dolan", year: 2000 },
+
+  // ── FALL ──────────────────────────────────────────────────────────────────
+  // Hämtas från content/cases/index.json, samma lista som quizet använder
+  ...cases.map((c): Resource => ({
+    mediatype: "Fall",
+    category: c.category as Resource["category"],
+    level: c.level as Resource["level"],
+    lang: "sv",
+    title: c.name,
+    author: `${c.country} · ${c.year}`,
+    url: `/lar-dig-mer/fall/${c.id}`,
+  })),
 ];
 
-const MEDIATYPES = ["Podd", "Bok", "Artikel", "Film", "Kurs", "Dokument"] as const;
+const MEDIATYPES = ["Podd", "Bok", "Artikel", "Film", "Kurs", "Dokument", "Fall"] as const;
 
 export default function LearnPage() {
   const [filterMediatype, setFilterMediatype] = useState("");
@@ -272,8 +286,25 @@ export default function LearnPage() {
               </>
             );
 
+            if (r.url && r.caseUrl) {
+              // två länkar kan inte ligga i varandra, därför eget kort
+              return (
+                <article key={i} className="resource-card">
+                  <a href={r.url} target="_blank" rel="noopener noreferrer"
+                    style={{ display: "block", textDecoration: "none", color: "inherit" }}>
+                    {inner}
+                  </a>
+                  <p style={{ marginTop: "0.4rem", fontSize: "0.75rem" }}>
+                    <a href={r.caseUrl} style={{ textDecoration: "underline" }}>Fördjupning om fallet →</a>
+                  </p>
+                </article>
+              );
+            }
+
+            const external = r.url?.startsWith("http");
+
             return r.url ? (
-              <a key={i} href={r.url} target="_blank" rel="noopener noreferrer"
+              <a key={i} href={r.url} target={external ? "_blank" : undefined} rel={external ? "noopener noreferrer" : undefined}
                 className="resource-card"
                 style={{ display: "block", textDecoration: "none", color: "inherit" }}>
                 {inner}

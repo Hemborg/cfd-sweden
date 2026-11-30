@@ -1,6 +1,6 @@
 /* Generated from the original uapquiz HTML pages. */
 
-.uapq-case {--bg:#07091A;--surface:#0F1426;--surface-2:#192138;--accent:#E8A83E;--accent-dim:rgba(232,168,62,0.2);--accent-glow:rgba(232,168,62,0.07);--text:#DDD9CE;--text-muted:#6A7D9A;--border:#1E2D47;--radius:8px;--mono:'Courier New',Courier,monospace;--serif:Georgia,'Times New Roman',serif;--sans:system-ui,-apple-system,'Segoe UI',sans-serif;
+.uapq-case {--bg:var(--paper);--surface:#FFFFFF;--surface-2:#FFFFFF;--accent:#0A4A85;--accent-dim:rgba(10,74,133,0.45);--accent-glow:rgba(10,74,133,0.07);--text:#14171C;--text-muted:#333A45;--border:#9AA1AB;--radius:8px;--mono:'Courier New',Courier,monospace;--serif:Georgia,'Times New Roman',serif;--sans:system-ui,-apple-system,'Segoe UI',sans-serif;
   background: var(--bg);
   color: var(--text);
   font-family: var(--sans);
@@ -9,6 +9,7 @@
   /* neutralise the site's global element styles */
   & h1, & h2 { font-family: var(--serif); font-weight: normal; letter-spacing: normal; color: var(--text); }
   & p { margin: 0; }
+  & .back-links { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem 1.5rem; }
   & button:disabled { cursor: default; }
   & .eyebrow { display: block; font-weight: 400; }
   & .eyebrow::before { content: none; }
@@ -43,8 +44,4 @@ h1{font-family:var(--serif);font-size:clamp(1.8rem,5vw,2.6rem);font-weight:norma
 .nav a{font-family:var(--mono);font-size:.72rem;color:var(--text-muted);text-decoration:none;border:1px solid var(--border);border-radius:5px;padding:.28rem .6rem;transition:border-color .15s,color .15s;}
 .nav a:hover{border-color:var(--accent);color:var(--accent);}
 .nav a.here{border-color:var(--accent-dim);background:var(--accent-glow);color:var(--accent);pointer-events:none;}
-}
-
-@media (prefers-color-scheme: light) {
-  .uapq-case {--bg:#EDE9E0;--surface:#F7F4ED;--surface-2:#FFFFFF;--accent:#A85F08;--accent-dim:rgba(168,95,8,0.15);--accent-glow:rgba(168,95,8,0.06);--text:#14192B;--text-muted:#58647E;--border:#CEC8BC;}
 }

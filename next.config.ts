@@ -2,6 +2,11 @@ import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
   experimental: { cpus: 2 },
+  async redirects() {
+    return [
+      { source: "/testversion/quiz/:id", destination: "/lar-dig-mer/fall/:id", permanent: false },
+    ];
+  },
   async headers() {
     return [
       {
