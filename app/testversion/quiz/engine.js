@@ -36,7 +36,7 @@ const questions = [
    options:[
      {text:'Omöjligt — hemligheter av den storleken läcker alltid. 80 år är för länge.',points:0},
      {text:'Det händer, men en heltäckande UAP-mörkläggning verkar överdrivet',points:1},
-     {text:'Senatsförhören i USA och liknande processer i Frankrike och Brasilien talar sitt tydliga språk',points:2},
+     {text:'Senatsförhören i USA och liknande processer i Frankrike och Brasilien pekar på att det finns en mörkläggning.',points:2},
    ]},
   {id:'f4',scoring:'points',text:'Var du medveten om att militärer i mer än tio länder — oberoende av varandra — har rapporterat UAP-incidenter?',subtitle:'',
    options:[
