@@ -268,6 +268,13 @@
 .tv-page .editorial-block ul { padding-left: 1.35rem; margin-bottom: 1rem; color: #334155; }
 .tv-page .editorial-block li { margin-bottom: .55rem; }
 
+/* Key facts (quiz) */
+.tv-page .facts { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem 1.5rem; }
+@media (max-width: 560px) { .tv-page .facts { grid-template-columns: 1fr; } }
+.tv-page .facts dt { font-size: .8rem; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; color: var(--text-muted); }
+.tv-page .facts dd { color: #334155; margin: .15rem 0 0; }
+.tv-page .editorial-block a { color: var(--accent-teal); text-decoration: underline; }
+
 /* Checklist (del1) */
 .tv-page .filter-item {
   display: flex;

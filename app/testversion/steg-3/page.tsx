@@ -1,17 +1,10 @@
 import Link from "next/link";
+import { StepBar } from "../StepBar";
 
 export default function Steg3Page() {
   return (
     <div className="tv-page">
-      <nav className="step-bar" aria-label="Steg i guiden">
-        <Link href="/lar-dig-mer" className="parent-link">Lär dig mer</Link>
-        <span className="sep">/</span>
-        <Link href="/testversion">Steg 1: Hur vet jag?</Link>
-        <span className="sep">·</span>
-        <Link href="/testversion/steg-2">Steg 2: Vad spelar det för roll?</Link>
-        <span className="sep">·</span>
-        <a className="active">Steg 3: Myndigheter &amp; omvärld</a>
-      </nav>
+      <StepBar />
 
       <div className="container">
         <div className="editorial">

@@ -1,6 +1,7 @@
 "use client";
 import { useState } from "react";
 import Link from "next/link";
+import { StepBar } from "./StepBar";
 
 export default function TestversionPage() {
   const [triCaption, setTriCaption] = useState(
@@ -11,15 +12,7 @@ export default function TestversionPage() {
   return (
     <div className="tv-page">
       {/* Step navigation — sub-nav under Lär dig mer */}
-      <nav className="step-bar" aria-label="Steg i guiden">
-        <Link href="/lar-dig-mer" className="parent-link">Lär dig mer</Link>
-        <span className="sep">/</span>
-        <a className="active">Steg 1: Hur vet jag?</a>
-        <span className="sep">·</span>
-        <Link href="/testversion/steg-2">Steg 2: Vad spelar det för roll?</Link>
-        <span className="sep">·</span>
-        <Link href="/testversion/steg-3">Steg 3: Myndigheter &amp; omvärld</Link>
-      </nav>
+      <StepBar />
 
       {/* Hero */}
       <section className="hero" id="intro">
