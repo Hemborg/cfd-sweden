@@ -12,7 +12,7 @@ export function StepBar() {
   const pathname = usePathname();
 
   function item(href: string, label: string) {
-    const active = pathname === href;
+    const active = pathname === href || (href === "/testversion/quiz" && pathname.startsWith(`${href}/`));
     return (
       <Link href={href} className={active ? "active" : undefined} aria-current={active ? "page" : undefined}>
         {label}

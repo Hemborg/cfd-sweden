@@ -1,0 +1,50 @@
+/* Generated from the original uapquiz HTML pages. */
+
+.uapq-case {--bg:#07091A;--surface:#0F1426;--surface-2:#192138;--accent:#E8A83E;--accent-dim:rgba(232,168,62,0.2);--accent-glow:rgba(232,168,62,0.07);--text:#DDD9CE;--text-muted:#6A7D9A;--border:#1E2D47;--radius:8px;--mono:'Courier New',Courier,monospace;--serif:Georgia,'Times New Roman',serif;--sans:system-ui,-apple-system,'Segoe UI',sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--sans);
+  line-height: normal;
+
+  /* neutralise the site's global element styles */
+  & h1, & h2 { font-family: var(--serif); font-weight: normal; letter-spacing: normal; color: var(--text); }
+  & p { margin: 0; }
+  & button:disabled { cursor: default; }
+  & .eyebrow { display: block; font-weight: 400; }
+  & .eyebrow::before { content: none; }
+
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+.page-wrap{max-width:720px;margin:0 auto;padding:max(3rem,6vh) 1.5rem 4rem;}
+.back-link{display:inline-flex;align-items:center;gap:.4rem;font-family:var(--mono);font-size:.78rem;color:var(--text-muted);text-decoration:none;letter-spacing:.08em;margin-bottom:2.5rem;transition:color .15s;}
+.back-link:hover{color:var(--accent);}
+.eyebrow{font-family:var(--mono);font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-bottom:.75rem;}
+h1{font-family:var(--serif);font-size:clamp(1.8rem,5vw,2.6rem);font-weight:normal;line-height:1.18;margin-bottom:1rem;}
+.meta{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:2rem;}
+.badge{font-family:var(--mono);font-size:.74rem;background:var(--surface);border:1px solid var(--border);border-radius:100px;padding:.25rem .7rem;color:var(--text-muted);}
+.badge.type{background:var(--accent-glow);border-color:var(--accent-dim);color:var(--accent);}
+.sec{margin-bottom:2rem;}
+.sec-lbl{font-family:var(--mono);font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;color:var(--text-muted);border-bottom:1px solid var(--border);padding-bottom:.4rem;margin-bottom:.75rem;}
+.lead{font-size:1.08rem;line-height:1.72;margin-bottom:1rem;}
+.body{font-size:.97rem;line-height:1.72;color:var(--text-muted);}
+.body p{margin-bottom:.9rem;}
+.body p:last-child{margin-bottom:0;}
+.facts{background:var(--surface);border:1px solid var(--border);border-left:3px solid var(--accent);border-radius:var(--radius);padding:1rem 1.25rem;display:grid;grid-template-columns:1fr 1fr;gap:.2rem 1.5rem;}
+@media(max-width:480px){.facts{grid-template-columns:1fr;}}
+.facts dt{font-family:var(--mono);font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;color:var(--text-muted);margin-top:.7rem;}
+.facts dt:first-child,.facts dt:nth-child(2){margin-top:0;}
+.facts dd{font-size:.9rem;color:var(--text);margin-top:.15rem;}
+.why{background:var(--accent-glow);border:1px solid var(--accent-dim);border-radius:var(--radius);padding:1rem 1.25rem;font-size:.95rem;line-height:1.65;font-style:italic;}
+.sources{display:flex;flex-direction:column;gap:.55rem;}
+.src{font-family:var(--mono);font-size:.8rem;color:var(--text-muted);text-decoration:none;display:inline-flex;align-items:flex-start;gap:.35rem;transition:color .15s;line-height:1.45;}
+.src::before{content:'↗';font-size:.72rem;opacity:.6;flex-shrink:0;margin-top:.15rem;}
+.src:hover{color:var(--accent);}
+.nav-lbl{font-family:var(--mono);font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;color:var(--text-muted);margin-bottom:.65rem;}
+.nav{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:3rem;padding-top:2rem;border-top:1px solid var(--border);}
+.nav a{font-family:var(--mono);font-size:.72rem;color:var(--text-muted);text-decoration:none;border:1px solid var(--border);border-radius:5px;padding:.28rem .6rem;transition:border-color .15s,color .15s;}
+.nav a:hover{border-color:var(--accent);color:var(--accent);}
+.nav a.here{border-color:var(--accent-dim);background:var(--accent-glow);color:var(--accent);pointer-events:none;}
+}
+
+@media (prefers-color-scheme: light) {
+  .uapq-case {--bg:#EDE9E0;--surface:#F7F4ED;--surface-2:#FFFFFF;--accent:#A85F08;--accent-dim:rgba(168,95,8,0.15);--accent-glow:rgba(168,95,8,0.06);--text:#14192B;--text-muted:#58647E;--border:#CEC8BC;}
+}
